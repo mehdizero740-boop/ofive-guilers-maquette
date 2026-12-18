@@ -53,7 +53,7 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 </a>
 <nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 30px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase">
 <a href="#signature" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">01.</span> Signature</a>
-<a href="#carte" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">02.</span> La Carte</a>
+<a href="carte.html" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">02.</span> La Carte</a>
 <a href="#insta" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">03.</span> En images</a>
 <a href="#spot" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">04.</span> Le Spot</a>
 </nav>
@@ -66,7 +66,7 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 <h1 style="margin: 18px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(72px, 9.5vw, 144px); line-height: .88; letter-spacing: 1px; text-transform: uppercase">Fait maison.<br><span style="background: linear-gradient(180deg, #FFE7B8 0%, #FFB040 40%, #FF5A12 85%); -webkit-background-clip: text; background-clip: text; color: transparent">Servi brûlant.</span></h1>
 <p style="margin: 28px 0 0; max-width: 500px; font-size: 19px; line-height: 1.6; color: #E1D7C9">Steak frais, buns briochés, poulet crunchy, pains maison faits chaque jour et frites maison fraîches. Bienvenue chez O'FIVE, à Guilers.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px">
-<a href="#carte" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 40px rgba(255,110,20,.45)">Voir la carte</a>
+<a href="carte.html" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 40px rgba(255,110,20,.45)">Voir la carte</a>
 <a href="#spot" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; border-radius: 999px; background: rgba(7,5,4,.45); border: 1.5px solid rgba(245,239,230,.4); color: #F5EFE6; font-weight: 600; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none">Itinéraire</a>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 28px; margin-top: 40px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #C9C0B4">
@@ -116,47 +116,17 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 </div>
 </section>
 
-<section id="carte" style="max-width: 1360px; margin: 0 auto; padding: 60px 40px 110px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
-<div>
+<section id="carte" style="max-width: 1360px; margin: 0 auto; padding: 40px 40px 110px">
+<div style="position: relative; overflow: hidden; border-radius: 28px; border: 1px solid rgba(255,122,26,.4); min-height: 380px; display: flex; align-items: flex-end">
+<img src="img/smashfries.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,5,4,.95) 0%, rgba(7,5,4,.7) 45%, rgba(7,5,4,.1) 100%)"></div>
+<div style="position: relative; padding: 50px; max-width: 620px">
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 5px; color: #FF7A1A; text-transform: uppercase">02. La Carte</p>
-<h2 style="margin: 14px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(56px, 7vw, 100px); line-height: .9; text-transform: uppercase">Choisis ton arme</h2>
+<h2 style="margin: 14px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(52px, 6.5vw, 92px); line-height: .9; text-transform: uppercase">Choisis ton arme</h2>
+<p style="margin: 18px 0 0; font-size: 17px; line-height: 1.6; color: #D8CFC2">Burgers signatures, tacos gratinés, kebab, assiettes, salades et desserts maison.</p>
+<a href="carte.html" style="display: inline-flex; align-items: center; min-height: 56px; margin-top: 28px; padding: 0 34px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none">Voir toute la carte</a>
 </div>
-<p style="margin: 0; font-size: 15px; color: #A89F94">Prix sur place · Uber Eats disponible</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 50px">
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/raclette.jpg" alt="Le Montagnard, burger à la raclette" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Le Montagnard</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Raclette de Savoie fondante, cheddar, bacon de veau, pain brioché toasté au beurre breton</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">Double 16,00 €</p></div>
-</article>
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/bigstack.jpg" alt="Le Crunchy Bacon, burger au poulet crunchy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Crunchy Bacon</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Poulet crunchy, double cheddar, bacon de veau roasted, oignons frits, sauce Texas</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">Simple 12,50 € · Double 17,00 €</p></div>
-</article>
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/triple.jpg" alt="Le Smash, steaks smashés et cheddar" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Le Smash</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Steaks frais smashés, double cheddar, sauce bridge burger maison</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
-</article>
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/tacos.jpg" alt="Tacos gratiné au fromage et lardons de veau" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Tacos gratiné</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Sauce fromagère maison du chef, gratiné au choix : cheddar, raclette, chèvre…</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">M 7,80 € · L 9,00 €</p></div>
-</article>
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/kebab.jpg" alt="Assiette kebab avec salade et sauce blanche" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Kebab</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">En sandwich dans le pain maison ou en assiette avec frites et crudités fraîches</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
-</article>
-<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
-<img src="img/grill.jpg" alt="Assiettes de grillades : merguez, steak, poulet et frites" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
-<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Assiette Mixte</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Grillades, merguez, steak, poulet mariné, frites maison et crudités</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
-</article>
-</div>
-<p style="margin: 30px 0 0; font-size: 14px; color: #A89F94">Aussi : Fish Hawaï (12,50 € / 17,00 €), Chèvre et Miel (double 16,00 €), salades César et Roma, Burrata House, desserts maison.</p>
 </section>
 
 <section id="insta" style="background: #0E0A07; border-top: 1px solid rgba(245,239,230,.08); border-bottom: 1px solid rgba(245,239,230,.08)">
