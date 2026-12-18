@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>O'FIVE Guilers — Maquette</title>
+<link rel="icon" href="img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070504}
+a{color:#FF7A1A}a:hover{color:#FFA05C}
+@keyframes ofSmoke{0%,100%{opacity:.2;transform:translate(0,0) scale(1)}50%{opacity:.5;transform:translate(30px,-40px) scale(1.15)}}
+@keyframes ofEmber{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-620px) translateX(40px);opacity:0}}
+@keyframes ofMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ofFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes ofFlicker{0%,100%{opacity:.8}45%{opacity:1}55%{opacity:.65}}
+.of-smoke{animation:ofSmoke 9s ease-in-out infinite}
+.of-ember{animation:ofEmber 6s linear infinite}
+.of-track{animation:ofMarquee 30s linear infinite}
+.of-float{animation:ofFloat 6s ease-in-out infinite}
+.of-glow{animation:ofFlicker 3s ease-in-out infinite}
+.of-card img{transition:transform .6s}.of-card:hover img{transform:scale(1.07)}
+.of-card{transition:border-color .3s}.of-card:hover{border-color:#FF7A1A}
+</style>
+
+<style>html{scroll-behavior:smooth}body{padding-bottom:44px}@media (max-width:640px){header nav{display:none!important}}</style>
+</head>
+<body>
+
+<div style="width: 100%; min-height: 100vh; background: #070504; color: #F5EFE6; font-family: Inter, system-ui, sans-serif; overflow: hidden">
+
+<section id="top" style="position: relative; overflow: hidden">
+<img src="img/devanture-nuit.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; filter: blur(2px)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(60% 70% at 72% 55%, rgba(255,90,10,.35), rgba(7,5,4,0) 70%), linear-gradient(180deg, rgba(7,5,4,.9) 0%, rgba(7,5,4,.55) 40%, #070504 100%)"></div>
+<div aria-hidden="true" class="of-smoke" style="position: absolute; left: 45%; top: 10%; width: 700px; height: 500px; border-radius: 50%; background: rgba(220,212,200,.2); filter: blur(80px)"></div>
+<div aria-hidden="true" class="of-smoke" style="position: absolute; left: -10%; bottom: 0; width: 600px; height: 400px; border-radius: 50%; background: rgba(220,212,200,.14); filter: blur(80px); animation-delay: -4s"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<span class="of-ember" style="position: absolute; left: 52%; bottom: 0; width: 4px; height: 4px; border-radius: 50%; background: #FFB04A; box-shadow: 0 0 10px #FF7A1A"></span>
+<span class="of-ember" style="position: absolute; left: 61%; bottom: 0; width: 3px; height: 3px; border-radius: 50%; background: #FFD27A; box-shadow: 0 0 10px #FF7A1A; animation-delay: -2s"></span>
+<span class="of-ember" style="position: absolute; left: 70%; bottom: 0; width: 5px; height: 5px; border-radius: 50%; background: #FF9A3A; box-shadow: 0 0 12px #FF5A0A; animation-delay: -4s"></span>
+<span class="of-ember" style="position: absolute; left: 80%; bottom: 0; width: 3px; height: 3px; border-radius: 50%; background: #FFD27A; box-shadow: 0 0 10px #FF7A1A; animation-delay: -1s"></span>
+<span class="of-ember" style="position: absolute; left: 90%; bottom: 0; width: 4px; height: 4px; border-radius: 50%; background: #FFB04A; box-shadow: 0 0 10px #FF7A1A; animation-delay: -3s"></span>
+<span class="of-ember" style="position: absolute; left: 20%; bottom: 0; width: 3px; height: 3px; border-radius: 50%; background: #FF9A3A; box-shadow: 0 0 10px #FF5A0A; animation-delay: -5s"></span>
+</div>
+
+<header style="position: relative; z-index: 3; max-width: 1360px; margin: 0 auto; padding: 18px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="#top" aria-label="O'FIVE, accueil" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F5EFE6">
+<img src="img/logo.png" alt="" style="width: 64px; height: 69px; object-fit: contain">
+<span style="font-family: Anton, Impact, sans-serif; font-size: 24px; letter-spacing: 1px">O'FIVE <span style="font-family: Inter, sans-serif; font-size: 11px; letter-spacing: 3px; color: #A89F94; vertical-align: middle">GUILERS</span></span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 30px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase">
+<a href="#signature" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">01.</span> Signature</a>
+<a href="#carte" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">02.</span> La Carte</a>
+<a href="#insta" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">03.</span> En images</a>
+<a href="#spot" style="color: #F5EFE6; text-decoration: none"><span style="color: #FF7A1A">04.</span> Le Spot</a>
+</nav>
+<a href="#spot" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none">Commander</a>
+</header>
+
+<div style="position: relative; z-index: 2; max-width: 1360px; margin: 0 auto; padding: 30px 40px 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 6px; text-transform: uppercase; color: #FF9A4A">Burgers · Kebab · Tacos — 100 % halal</p>
+<h1 style="margin: 18px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(72px, 9.5vw, 144px); line-height: .88; letter-spacing: 1px; text-transform: uppercase">Fait maison.<br><span style="background: linear-gradient(180deg, #FFE7B8 0%, #FFB040 40%, #FF5A12 85%); -webkit-background-clip: text; background-clip: text; color: transparent">Servi brûlant.</span></h1>
+<p style="margin: 28px 0 0; max-width: 500px; font-size: 19px; line-height: 1.6; color: #E1D7C9">Steak frais, buns briochés, poulet crunchy, pains maison faits chaque jour et frites maison fraîches. Bienvenue chez O'FIVE, à Guilers.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px">
+<a href="#carte" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 40px rgba(255,110,20,.45)">Voir la carte</a>
+<a href="#spot" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; border-radius: 999px; background: rgba(7,5,4,.45); border: 1.5px solid rgba(245,239,230,.4); color: #F5EFE6; font-weight: 600; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none">Itinéraire</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; margin-top: 40px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #C9C0B4">
+<span><b style="color: #FFC94A">★ 4,8</b> · 617 avis Google</span><span>Ouvert 7j/7</span><span>Titres-restaurant acceptés</span>
+</div>
+</div>
+
+<div aria-hidden="true" style="flex: 1 1 500px; position: relative; min-height: 680px">
+<div class="of-glow" style="position: absolute; left: 10%; right: 0; top: 15%; bottom: 5%; background: radial-gradient(closest-side, rgba(255,100,20,.6), rgba(255,100,20,0)); filter: blur(30px)"></div>
+<div class="of-float" style="position: absolute; left: 14%; top: 20px; width: 400px; max-width: 78%; height: 560px; transform: rotate(-3deg); border-radius: 28px; overflow: hidden; border: 2px solid rgba(255,140,50,.6); box-shadow: 0 40px 90px rgba(0,0,0,.7), 0 0 60px rgba(255,100,20,.35)">
+<img src="img/stack.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover">
+</div>
+<div class="of-float" style="position: absolute; left: 0; bottom: 10px; width: 210px; height: 250px; transform: rotate(-9deg); border-radius: 20px; overflow: hidden; border: 2px solid rgba(245,239,230,.5); box-shadow: 0 30px 60px rgba(0,0,0,.7); animation-delay: -2s">
+<img src="img/triple.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover">
+</div>
+<div class="of-float" style="position: absolute; right: 0; top: 70px; width: 200px; height: 260px; transform: rotate(7deg); border-radius: 20px; overflow: hidden; border: 2px solid rgba(245,239,230,.5); box-shadow: 0 30px 60px rgba(0,0,0,.7); animation-delay: -4s">
+<img src="img/cheesesmash.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover">
+</div>
+<div style="position: absolute; right: 4%; bottom: 40px; padding: 16px 22px; border-radius: 18px; background: rgba(7,5,4,.8); border: 1px solid rgba(255,122,26,.5); backdrop-filter: blur(6px)">
+<p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: 36px; line-height: 1; color: #FF7A1A">4,8 ★</p>
+<p style="margin: 6px 0 0; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #C9C0B4">617 avis Google</p>
+</div>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="background: #FF7A1A; color: #140A03; overflow: hidden; padding: 18px 0; transform: rotate(-1.5deg); margin: -20px -20px 0; position: relative; z-index: 3">
+<div class="of-track" style="display: flex; width: max-content; gap: 40px; font-family: Anton, Impact, sans-serif; font-size: 40px; letter-spacing: 2px; white-space: nowrap">
+<span>LE FIVE-O ✦ LE MONTAGNARD ✦ CRUNCHY BACON ✦ FISH HAWAÏ ✦ TACOS GRATINÉ ✦ KEBAB ✦ GRILLADES ✦</span><span>LE FIVE-O ✦ LE MONTAGNARD ✦ CRUNCHY BACON ✦ FISH HAWAÏ ✦ TACOS GRATINÉ ✦ KEBAB ✦ GRILLADES ✦</span>
+</div>
+</div>
+
+<section id="signature" style="max-width: 1360px; margin: 0 auto; padding: 140px 40px 90px; display: flex; flex-wrap: wrap; gap: 70px; align-items: center">
+<div style="flex: 1 1 460px; position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 8% -4% -6% 6%; background: radial-gradient(closest-side, rgba(255,110,20,.5), rgba(255,110,20,0)); filter: blur(30px)"></div>
+<img src="img/crunchy.jpg" alt="Le Five-O : poulet crunchy, steak, cheddar et bacon de veau dans un bun brioché" style="position: relative; display: block; width: 100%; height: 600px; object-fit: cover; border-radius: 28px; border: 1px solid rgba(255,122,26,.45)">
+</div>
+<div style="flex: 1 1 460px">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 5px; color: #FF7A1A; text-transform: uppercase">01. La signature</p>
+<h2 style="margin: 16px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(80px, 10vw, 150px); line-height: .85; text-transform: uppercase">Le Five-O</h2>
+<p style="margin: 26px 0 0; font-size: 18px; line-height: 1.7; color: #C9C0B4">Le burger qui porte le nom de la maison : poulet crunchy <i>et</i> steak maison dans le même bun brioché, double cheddar, bacon de veau roasted, oignons frits, cornichons et sauce Texas maison.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px">
+<div style="flex: 1 1 160px; padding: 22px 26px; border-radius: 18px; background: #140D08; border: 1px solid rgba(255,122,26,.35)"><p style="margin: 0; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #A89F94">Simple</p><p style="margin: 6px 0 0; font-family: Anton, Impact, sans-serif; font-size: 48px; line-height: 1; color: #FF7A1A">14,50 €</p></div>
+<div style="flex: 1 1 160px; padding: 22px 26px; border-radius: 18px; background: linear-gradient(120deg, #FF7A1A, #E04A0C); color: #140A03"><p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase">Double</p><p style="margin: 6px 0 0; font-family: Anton, Impact, sans-serif; font-size: 48px; line-height: 1">18,50 €</p></div>
+</div>
+<p style="margin: 16px 0 0; font-size: 14px; color: #A89F94">Tous nos burgers sont servis avec frites maison.</p>
+</div>
+</section>
+
+<section id="carte" style="max-width: 1360px; margin: 0 auto; padding: 60px 40px 110px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 5px; color: #FF7A1A; text-transform: uppercase">02. La Carte</p>
+<h2 style="margin: 14px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(56px, 7vw, 100px); line-height: .9; text-transform: uppercase">Choisis ton arme</h2>
+</div>
+<p style="margin: 0; font-size: 15px; color: #A89F94">Prix sur place · Uber Eats disponible</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 50px">
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/raclette.jpg" alt="Le Montagnard, burger à la raclette" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Le Montagnard</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Raclette de Savoie fondante, cheddar, bacon de veau, pain brioché toasté au beurre breton</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">Double 16,00 €</p></div>
+</article>
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/bigstack.jpg" alt="Le Crunchy Bacon, burger au poulet crunchy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Crunchy Bacon</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Poulet crunchy, double cheddar, bacon de veau roasted, oignons frits, sauce Texas</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">Simple 12,50 € · Double 17,00 €</p></div>
+</article>
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/triple.jpg" alt="Le Smash, steaks smashés et cheddar" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Le Smash</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Steaks frais smashés, double cheddar, sauce bridge burger maison</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
+</article>
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/tacos.jpg" alt="Tacos gratiné au fromage et lardons de veau" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Tacos gratiné</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Sauce fromagère maison du chef, gratiné au choix : cheddar, raclette, chèvre…</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">M 7,80 € · L 9,00 €</p></div>
+</article>
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/kebab.jpg" alt="Assiette kebab avec salade et sauce blanche" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Kebab</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">En sandwich dans le pain maison ou en assiette avec frites et crudités fraîches</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
+</article>
+<article class="of-card" style="position: relative; height: 460px; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,239,230,.14)">
+<img src="img/grill.jpg" alt="Assiettes de grillades : merguez, steak, poulet et frites" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,5,4,0) 35%, rgba(7,5,4,.95) 100%)"></div>
+<div style="position: absolute; left: 26px; right: 26px; bottom: 24px"><h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 40px; text-transform: uppercase">Assiette Mixte</h3><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #D8CFC2">Grillades, merguez, steak, poulet mariné, frites maison et crudités</p><p style="margin: 10px 0 0; font-weight: 700; color: #FF7A1A">[PRIX]</p></div>
+</article>
+</div>
+<p style="margin: 30px 0 0; font-size: 14px; color: #A89F94">Aussi : Fish Hawaï (12,50 € / 17,00 €), Chèvre et Miel (double 16,00 €), salades César et Roma, Burrata House, desserts maison.</p>
+</section>
+
+<section id="insta" style="background: #0E0A07; border-top: 1px solid rgba(245,239,230,.08); border-bottom: 1px solid rgba(245,239,230,.08)">
+<div style="max-width: 1360px; margin: 0 auto; padding: 100px 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 5px; color: #FF7A1A; text-transform: uppercase">03. En images</p>
+<h2 style="margin: 14px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(56px, 7vw, 100px); line-height: .9; text-transform: uppercase">Ça se passe ici</h2>
+</div>
+<a href="https://www.instagram.com/ofive.guilers/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1.5px solid rgba(245,239,230,.35); color: #F5EFE6; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@ofive.guilers</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 46px">
+<img src="img/smashfries.jpg" alt="Burger au cheddar fondu et frites maison" style="width: 100%; height: 380px; object-fit: cover; border-radius: 20px">
+<img src="img/trays.jpg" alt="Plateaux de burgers et frites maison" style="width: 100%; height: 380px; object-fit: cover; border-radius: 20px">
+<img src="img/cheesesmash.jpg" alt="Triple smash cheddar" style="width: 100%; height: 380px; object-fit: cover; border-radius: 20px">
+<img src="img/terrasse.jpg" alt="La terrasse d'O'FIVE" style="width: 100%; height: 380px; object-fit: cover; border-radius: 20px">
+</div>
+</div>
+</section>
+
+<section id="spot" style="max-width: 1360px; margin: 0 auto; padding: 110px 40px; display: flex; flex-wrap: wrap; gap: 50px; align-items: center">
+<div style="flex: 1 1 400px">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 5px; color: #FF7A1A; text-transform: uppercase">04. Le Spot</p>
+<h2 style="margin: 14px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(56px, 7vw, 100px); line-height: .9; text-transform: uppercase">Tu peux pas<br>le rater.</h2>
+<address style="margin: 28px 0 0; font-style: normal; font-size: 21px; line-height: 1.6">18 bis Rue Charles de Gaulle<br>29820 Guilers</address>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.7; color: #A89F94">Ouvert 7j/7 · [HORAIRES]<br><a href="mailto:ofive.guilers@gmail.com">ofive.guilers@gmail.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px">
+<span style="padding: 10px 16px; border-radius: 999px; background: #1A120C; border: 1px solid rgba(245,239,230,.14); font-size: 13px">Sur place &amp; terrasse</span>
+<span style="padding: 10px 16px; border-radius: 999px; background: #1A120C; border: 1px solid rgba(245,239,230,.14); font-size: 13px">À emporter</span>
+<span style="padding: 10px 16px; border-radius: 999px; background: #1A120C; border: 1px solid rgba(245,239,230,.14); font-size: 13px">Uber Eats</span>
+<span style="padding: 10px 16px; border-radius: 999px; background: #1A120C; border: 1px solid rgba(245,239,230,.14); font-size: 13px">Parking gratuit</span>
+<span style="padding: 10px 16px; border-radius: 999px; background: #1A120C; border: 1px solid rgba(245,239,230,.14); font-size: 13px">Titres-restaurant</span>
+</div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=O+FIVE+Guilers" style="display: inline-flex; align-items: center; min-height: 56px; margin-top: 32px; padding: 0 34px; border-radius: 999px; background: #FF7A1A; color: #140A03; font-weight: 700; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none">Itinéraire</a>
+</div>
+<div style="flex: 1.3 1 520px; position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 10% 5% -8% 5%; background: radial-gradient(closest-side, rgba(255,110,20,.5), rgba(255,110,20,0)); filter: blur(30px)"></div>
+<img src="img/devanture.jpg" alt="La devanture orange et flammes d'O'FIVE à Guilers" style="position: relative; display: block; width: 100%; height: 520px; object-fit: cover; border-radius: 26px; border: 1px solid rgba(255,122,26,.4)">
+</div>
+</section>
+
+<footer style="border-top: 1px solid rgba(245,239,230,.1)">
+<div style="max-width: 1360px; margin: 0 auto; padding: 30px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 13px; color: #A89F94">
+<span style="display: flex; align-items: center; gap: 12px"><img src="img/logo.png" alt="O'FIVE Restaurant" style="width: 46px; height: 50px; object-fit: contain">Guilers, Finistère</span>
+<span>Burgers · Kebab · Tacos · Kapsalon · Halal</span>
+</div>
+</footer>
+</div>
+
+<div role="note" style="position:fixed;left:0;right:0;bottom:0;z-index:100;padding:10px 16px;background:#FF7A1A;color:#140A03;font:600 13px/1.4 Inter,system-ui,sans-serif;text-align:center">Maquette — proposition de site pour O'FIVE Guilers, non officielle. Prix et horaires à confirmer.</div>
+</body>
+</html>
