@@ -26,7 +26,7 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 .of-card{transition:border-color .3s}.of-card:hover{border-color:#FF7A1A}
 </style>
 
-<style>html{scroll-behavior:smooth}body{padding-bottom:44px}@media (max-width:640px){header nav{display:none!important}}.of-dish{transition:transform .35s,border-color .35s,box-shadow .35s}.of-dish:hover{transform:translateY(-6px);border-color:#FF7A1A;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 40px rgba(255,110,20,.25)}
+<style>html{scroll-behavior:smooth}body{padding-bottom:44px}@keyframes ofHeat{0%,100%{filter:drop-shadow(0 0 16px rgba(255,90,10,.45))}50%{filter:drop-shadow(0 0 34px rgba(255,130,20,.85))}}.of-heat{display:inline-block;animation:ofHeat 2.6s ease-in-out infinite}h1{line-height:1.12!important}@media (max-width:820px){.of-featimg{width:100%!important;opacity:.45}}@media (max-width:640px){[style*="letter-spacing: 6px"]{letter-spacing:3px!important;font-size:11px!important}header{flex-wrap:nowrap!important}header>a:last-child{min-height:40px!important;padding:0 16px!important;font-size:12px!important}header img{width:48px!important;height:52px!important}[style*="min-height: 680px"]{min-height:500px!important}[style*="height: 560px; transform: rotate(-3deg)"]{height:440px!important}#top h1,section h1{font-size:68px!important}}@media (max-width:640px){header nav{display:none!important}}.of-dish{transition:transform .35s,border-color .35s,box-shadow .35s}.of-dish:hover{transform:translateY(-6px);border-color:#FF7A1A;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 40px rgba(255,110,20,.25)}
 .of-dish img{transition:transform .8s}.of-dish:hover img{transform:scale(1.08)}
 .of-pill{transition:background .25s,color .25s}.of-pill:hover{background:#FF7A1A;color:#140A03}
 </style>
@@ -44,6 +44,8 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 <img src="img/smashfries.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover">
 </div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(60% 80% at 50% 100%, rgba(255,90,10,.4), rgba(7,5,4,0) 70%), linear-gradient(180deg, rgba(7,5,4,.92) 0%, rgba(7,5,4,.55) 45%, #070504 100%)"></div>
+<canvas class="of-fire" data-strength="0.85" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: screen; opacity: .95; pointer-events: none"></canvas>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 160px; background: linear-gradient(180deg, rgba(7,5,4,0), #070504); pointer-events: none"></div>
 <div aria-hidden="true" class="of-smoke" style="position: absolute; left: 30%; top: 30%; width: 700px; height: 400px; border-radius: 50%; background: rgba(220,212,200,.16); filter: blur(80px)"></div>
 <header style="position: relative; z-index: 3; max-width: 1360px; margin: 0 auto; padding: 18px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
 <a href="index.html" aria-label="O'FIVE, accueil" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F5EFE6">
@@ -60,7 +62,7 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 </header>
 <div style="position: relative; z-index: 2; max-width: 1360px; margin: 0 auto; padding: 70px 40px 70px; text-align: center">
 <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 6px; text-transform: uppercase; color: #FF9A4A">Fait maison · 100 % halal · Guilers</p>
-<h1 style="margin: 16px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(90px, 14vw, 210px); line-height: .82; text-transform: uppercase">La <span style="background: linear-gradient(180deg, #FFE7B8 0%, #FFB040 40%, #FF5A12 85%); -webkit-background-clip: text; background-clip: text; color: transparent">Carte</span></h1>
+<h1 style="margin: 16px 0 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(90px, 14vw, 210px); line-height: .92; text-transform: uppercase">La <span class="of-heat" style="background: linear-gradient(180deg, #FFE7B8 0%, #FFB040 40%, #FF5A12 85%); -webkit-background-clip: text; background-clip: text; color: transparent">Carte</span></h1>
 <p style="margin: 22px auto 0; max-width: 600px; font-size: 19px; line-height: 1.6; color: #E6DDD0">Steak frais du boucher, pains cuits chaque jour, frites coupées sur place et sauces de la maison. Tu vas avoir du mal à choisir.</p>
 <nav aria-label="Catégories de la carte" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 34px"><a class="of-pill" href="#burgers" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(245,239,230,.25); background: rgba(7,5,4,.6); color: #F5EFE6; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none">Burgers</a><a class="of-pill" href="#tacos" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(245,239,230,.25); background: rgba(7,5,4,.6); color: #F5EFE6; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none">Tacos</a><a class="of-pill" href="#kebab" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(245,239,230,.25); background: rgba(7,5,4,.6); color: #F5EFE6; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none">Kebab &amp; assiettes</a><a class="of-pill" href="#salades" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(245,239,230,.25); background: rgba(7,5,4,.6); color: #F5EFE6; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none">Sandwichs, salades &amp; desserts</a></nav>
 </div>
@@ -68,8 +70,8 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 <section style="max-width: 1360px; margin: 0 auto; padding: 20px 40px 0">
 <article class="of-dish" style="position: relative; border-radius: 30px; overflow: hidden; border: 1px solid rgba(255,122,26,.5); min-height: 560px; display: flex; align-items: flex-end; background: #120C08">
 <span style="position: absolute; top: 18px; left: 18px; z-index: 2; padding: 7px 14px; border-radius: 999px; background: #FF7A1A;color:#140A03; font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase">La signature de la maison</span>
-<img src="img/crunchy.jpg" alt="Le Five-O : poulet crunchy, steak, cheddar fondu et bacon de veau" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%">
-<div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,5,4,.96) 0%, rgba(7,5,4,.75) 40%, rgba(7,5,4,.05) 75%)"></div>
+<img src="img/crunchy.jpg" alt="Le Five-O : poulet crunchy, steak, cheddar fondu et bacon de veau" class="of-featimg" style="position: absolute; top: 0; right: 0; width: 56%; height: 100%; object-fit: cover; object-position: 50% 45%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #120C08 0%, #120C08 42%, rgba(18,12,8,.55) 55%, rgba(18,12,8,0) 75%)"></div>
 <div style="position: relative; padding: 50px; max-width: 620px">
 <h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(72px, 9vw, 130px); line-height: .85; text-transform: uppercase">Le <span style="background: linear-gradient(180deg, #FFE7B8 0%, #FFB040 40%, #FF5A12 85%); -webkit-background-clip: text; background-clip: text; color: transparent">Five-O</span></h2>
 <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.65; color: #E6DDD0">Pourquoi choisir entre poulet et bœuf ? Un filet de poulet crunchy <b>et</b> un steak maison, empilés dans un bun brioché, noyés sous le double cheddar, avec bacon de veau roasted, oignons frits, cornichons et notre sauce Texas maison.</p>
@@ -221,5 +223,6 @@ a{color:#FF7A1A}a:hover{color:#FFA05C}
 </div>
 
 <div role="note" style="position:fixed;left:0;right:0;bottom:0;z-index:100;padding:10px 16px;background:#FF7A1A;color:#140A03;font:600 13px/1.4 Inter,system-ui,sans-serif;text-align:center">Maquette — proposition de site pour O'FIVE Guilers, non officielle. Prix et horaires à confirmer.</div>
+<script src="fire.js" defer></script>
 </body>
 </html>
